@@ -23,11 +23,14 @@ def send_message(message):
 
     data = json.dumps({"content": message}).encode("utf-8")
     request = urllib.request.Request(
-        WEBHOOK,
-        data=data,
-        headers={"Content-Type": "application/json"},
-        method="POST"
-    )
+    WEBHOOK,
+    data=data,
+    headers={
+        "Content-Type": "application/json",
+        "User-Agent": "FigurineHunter/1.0"
+    },
+    method="POST"
+)
 
     try:
         with urllib.request.urlopen(request, timeout=15) as response:
