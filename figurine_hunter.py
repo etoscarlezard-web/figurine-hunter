@@ -75,4 +75,4 @@ def process_listing(title, price, url, exceptional=False):
 
 if __name__ == "__main__":
     send_message("🕷️ Figurine Hunter : connexion Discord réussie !")
-    print("Test terminé. Source Vinted à connecter.")
+    print("Test Discord terminé.")
